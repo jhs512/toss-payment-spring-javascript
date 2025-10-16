@@ -1,0 +1,130 @@
+[20251015 15:39:31:957][INFO ][com.example.demo.DemoApplication] Starting DemoApplication using Java 17.0.9 with PID 26982 (/Users/jangka512/IdeaProjects/tosspayments-sample/spring-javascript/target/classes started by jangka512 in /Users/jangka512/IdeaProjects/tosspayments-sample/spring-javascript)
+[20251015 15:39:31:961][INFO ][com.example.demo.DemoApplication] No active profile set, falling back to 1 default profile: "default"
+[20251015 15:39:32:024][INFO ][o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor] Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+[20251015 15:39:32:025][INFO ][o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor] For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+[20251015 15:39:32:941][INFO ][o.s.b.w.embedded.tomcat.TomcatWebServer] Tomcat initialized with port 4000 (http)
+[20251015 15:39:32:948][INFO ][o.apache.coyote.http11.Http11NioProtocol] Initializing ProtocolHandler ["http-nio-4000"]
+[20251015 15:39:32:949][INFO ][o.apache.catalina.core.StandardService] Starting service [Tomcat]
+[20251015 15:39:32:950][INFO ][org.apache.catalina.core.StandardEngine] Starting Servlet engine: [Apache Tomcat/10.1.16]
+[20251015 15:39:32:981][INFO ][o.a.c.c.C.[Tomcat].[localhost].[/]] Initializing Spring embedded WebApplicationContext
+[20251015 15:39:32:982][INFO ][o.s.b.w.s.c.ServletWebServerApplicationContext] Root WebApplicationContext: initialization completed in 955 ms
+[20251015 15:39:33:258][INFO ][o.s.b.d.a.OptionalLiveReloadServer] LiveReload server is running on port 35729
+[20251015 15:39:33:271][INFO ][o.apache.coyote.http11.Http11NioProtocol] Starting ProtocolHandler ["http-nio-4000"]
+[20251015 15:39:33:288][INFO ][o.s.b.w.embedded.tomcat.TomcatWebServer] Tomcat started on port 4000 (http) with context path ''
+[20251015 15:39:33:298][INFO ][com.example.demo.DemoApplication] Started DemoApplication in 1.982 seconds (process running for 2.596)
+[20251015 15:39:39:676][INFO ][o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener] Restarting due to 15 class path changes (0 additions, 0 deletions, 15 modifications)
+[20251015 15:39:39:681][INFO ][o.apache.coyote.http11.Http11NioProtocol] Stopping ProtocolHandler ["http-nio-4000"]
+[20251015 15:39:39:750][INFO ][com.example.demo.DemoApplication] Starting DemoApplication using Java 17.0.9 with PID 26982 (/Users/jangka512/IdeaProjects/tosspayments-sample/spring-javascript/target/classes started by jangka512 in /Users/jangka512/IdeaProjects/tosspayments-sample/spring-javascript)
+[20251015 15:39:39:751][INFO ][com.example.demo.DemoApplication] No active profile set, falling back to 1 default profile: "default"
+[20251015 15:39:39:898][INFO ][o.s.b.w.embedded.tomcat.TomcatWebServer] Tomcat initialized with port 4000 (http)
+[20251015 15:39:39:899][INFO ][o.apache.coyote.http11.Http11NioProtocol] Initializing ProtocolHandler ["http-nio-4000"]
+[20251015 15:39:39:900][INFO ][o.apache.catalina.core.StandardService] Starting service [Tomcat]
+[20251015 15:39:39:900][INFO ][org.apache.catalina.core.StandardEngine] Starting Servlet engine: [Apache Tomcat/10.1.16]
+[20251015 15:39:39:908][INFO ][o.a.c.c.C.[Tomcat].[localhost].[/]] Initializing Spring embedded WebApplicationContext
+[20251015 15:39:39:909][INFO ][o.s.b.w.s.c.ServletWebServerApplicationContext] Root WebApplicationContext: initialization completed in 156 ms
+[20251015 15:39:39:986][INFO ][o.s.b.d.a.OptionalLiveReloadServer] LiveReload server is running on port 35729
+[20251015 15:39:39:997][INFO ][o.apache.coyote.http11.Http11NioProtocol] Starting ProtocolHandler ["http-nio-4000"]
+[20251015 15:39:39:999][INFO ][o.s.b.w.embedded.tomcat.TomcatWebServer] Tomcat started on port 4000 (http) with context path ''
+[20251015 15:39:40:003][INFO ][com.example.demo.DemoApplication] Started DemoApplication in 0.272 seconds (process running for 9.301)
+[20251015 15:39:40:004][INFO ][o.s.b.d.a.ConditionEvaluationDeltaLoggingListener] Condition evaluation unchanged
+[20251015 15:39:40:279][INFO ][o.a.c.c.C.[Tomcat].[localhost].[/]] Initializing Spring DispatcherServlet 'dispatcherServlet'
+[20251015 15:39:40:280][INFO ][o.s.web.servlet.DispatcherServlet] Initializing Servlet 'dispatcherServlet'
+[20251015 15:39:40:281][INFO ][o.s.web.servlet.DispatcherServlet] Completed initialization in 1 ms
+[20251015 15:49:30:186][INFO ][o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener] Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+[20251015 15:49:30:187][INFO ][o.apache.coyote.http11.Http11NioProtocol] Stopping ProtocolHandler ["http-nio-4000"]
+[20251015 15:49:30:218][INFO ][com.example.demo.DemoApplication] Starting DemoApplication using Java 17.0.9 with PID 26982 (/Users/jangka512/IdeaProjects/tosspayments-sample/spring-javascript/target/classes started by jangka512 in /Users/jangka512/IdeaProjects/tosspayments-sample/spring-javascript)
+[20251015 15:49:30:218][INFO ][com.example.demo.DemoApplication] No active profile set, falling back to 1 default profile: "default"
+[20251015 15:49:30:276][INFO ][o.s.b.w.embedded.tomcat.TomcatWebServer] Tomcat initialized with port 4000 (http)
+[20251015 15:49:30:277][INFO ][o.apache.coyote.http11.Http11NioProtocol] Initializing ProtocolHandler ["http-nio-4000"]
+[20251015 15:49:30:277][INFO ][o.apache.catalina.core.StandardService] Starting service [Tomcat]
+[20251015 15:49:30:277][INFO ][org.apache.catalina.core.StandardEngine] Starting Servlet engine: [Apache Tomcat/10.1.16]
+[20251015 15:49:30:279][INFO ][o.a.c.c.C.[Tomcat].[localhost].[/]] Initializing Spring embedded WebApplicationContext
+[20251015 15:49:30:279][INFO ][o.s.b.w.s.c.ServletWebServerApplicationContext] Root WebApplicationContext: initialization completed in 60 ms
+[20251015 15:49:30:312][INFO ][o.s.b.d.a.OptionalLiveReloadServer] LiveReload server is running on port 35729
+[20251015 15:49:30:314][INFO ][o.apache.coyote.http11.Http11NioProtocol] Starting ProtocolHandler ["http-nio-4000"]
+[20251015 15:49:30:315][INFO ][o.s.b.w.embedded.tomcat.TomcatWebServer] Tomcat started on port 4000 (http) with context path ''
+[20251015 15:49:30:317][INFO ][com.example.demo.DemoApplication] Started DemoApplication in 0.108 seconds (process running for 599.617)
+[20251015 15:49:30:317][INFO ][o.s.b.d.a.ConditionEvaluationDeltaLoggingListener] Condition evaluation unchanged
+[20251015 15:55:45:033][INFO ][o.a.c.c.C.[Tomcat].[localhost].[/]] Initializing Spring DispatcherServlet 'dispatcherServlet'
+[20251015 15:55:45:034][INFO ][o.s.web.servlet.DispatcherServlet] Initializing Servlet 'dispatcherServlet'
+[20251015 15:55:45:035][INFO ][o.s.web.servlet.DispatcherServlet] Completed initialization in 1 ms
+[20251015 20:48:01:338][INFO ][com.example.demo.DemoApplication] Starting DemoApplication using Java 17.0.9 with PID 29035 (/Users/jangka512/IdeaProjects/tosspayments-sample/spring-javascript/target/classes started by jangka512 in /Users/jangka512/IdeaProjects/tosspayments-sample/spring-javascript)
+[20251015 20:48:01:339][INFO ][com.example.demo.DemoApplication] No active profile set, falling back to 1 default profile: "default"
+[20251015 20:48:01:355][INFO ][o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor] Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+[20251015 20:48:01:355][INFO ][o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor] For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+[20251015 20:48:01:628][INFO ][o.s.b.w.embedded.tomcat.TomcatWebServer] Tomcat initialized with port 4000 (http)
+[20251015 20:48:01:630][INFO ][o.apache.coyote.http11.Http11NioProtocol] Initializing ProtocolHandler ["http-nio-4000"]
+[20251015 20:48:01:631][INFO ][o.apache.catalina.core.StandardService] Starting service [Tomcat]
+[20251015 20:48:01:631][INFO ][org.apache.catalina.core.StandardEngine] Starting Servlet engine: [Apache Tomcat/10.1.16]
+[20251015 20:48:01:642][INFO ][o.a.c.c.C.[Tomcat].[localhost].[/]] Initializing Spring embedded WebApplicationContext
+[20251015 20:48:01:642][INFO ][o.s.b.w.s.c.ServletWebServerApplicationContext] Root WebApplicationContext: initialization completed in 287 ms
+[20251015 20:48:01:751][INFO ][o.s.b.d.a.OptionalLiveReloadServer] LiveReload server is running on port 35729
+[20251015 20:48:01:755][INFO ][o.apache.coyote.http11.Http11NioProtocol] Starting ProtocolHandler ["http-nio-4000"]
+[20251015 20:48:01:761][INFO ][o.s.b.w.embedded.tomcat.TomcatWebServer] Tomcat started on port 4000 (http) with context path ''
+[20251015 20:48:01:764][INFO ][com.example.demo.DemoApplication] Started DemoApplication in 0.607 seconds (process running for 0.805)
+[20251015 20:53:33:512][INFO ][com.example.demo.DemoApplication] Starting DemoApplication using Java 17.0.9 with PID 29096 (/Users/jangka512/IdeaProjects/tosspayments-sample/spring-javascript/target/classes started by jangka512 in /Users/jangka512/IdeaProjects/tosspayments-sample/spring-javascript)
+[20251015 20:53:33:513][INFO ][com.example.demo.DemoApplication] No active profile set, falling back to 1 default profile: "default"
+[20251015 20:53:33:527][INFO ][o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor] Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+[20251015 20:53:33:527][INFO ][o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor] For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+[20251015 20:53:33:887][INFO ][o.s.b.w.embedded.tomcat.TomcatWebServer] Tomcat initialized with port 4000 (http)
+[20251015 20:53:33:889][INFO ][o.apache.coyote.http11.Http11NioProtocol] Initializing ProtocolHandler ["http-nio-4000"]
+[20251015 20:53:33:890][INFO ][o.apache.catalina.core.StandardService] Starting service [Tomcat]
+[20251015 20:53:33:890][INFO ][org.apache.catalina.core.StandardEngine] Starting Servlet engine: [Apache Tomcat/10.1.16]
+[20251015 20:53:33:901][INFO ][o.a.c.c.C.[Tomcat].[localhost].[/]] Initializing Spring embedded WebApplicationContext
+[20251015 20:53:33:901][INFO ][o.s.b.w.s.c.ServletWebServerApplicationContext] Root WebApplicationContext: initialization completed in 374 ms
+[20251015 20:53:34:008][INFO ][o.s.b.d.a.OptionalLiveReloadServer] LiveReload server is running on port 35729
+[20251015 20:53:34:012][INFO ][o.apache.coyote.http11.Http11NioProtocol] Starting ProtocolHandler ["http-nio-4000"]
+[20251015 20:53:34:019][INFO ][o.s.b.w.embedded.tomcat.TomcatWebServer] Tomcat started on port 4000 (http) with context path ''
+[20251015 20:53:34:022][INFO ][com.example.demo.DemoApplication] Started DemoApplication in 0.643 seconds (process running for 0.816)
+[20251015 20:56:45:670][INFO ][o.a.c.c.C.[Tomcat].[localhost].[/]] Initializing Spring DispatcherServlet 'dispatcherServlet'
+[20251015 20:56:45:670][INFO ][o.s.web.servlet.DispatcherServlet] Initializing Servlet 'dispatcherServlet'
+[20251015 20:56:45:671][INFO ][o.s.web.servlet.DispatcherServlet] Completed initialization in 1 ms
+[20251015 20:56:45:689][WARN ][o.s.w.s.m.s.DefaultHandlerExceptionResolver] Resolved [org.springframework.http.converter.HttpMessageNotReadableException: Required request body is missing: public org.springframework.http.ResponseEntity<org.json.simple.JSONObject> com.example.demo.controller.PaymentController.confirmPayment(jakarta.servlet.http.HttpServletRequest,java.lang.String) throws java.lang.Exception]
+[20251015 21:01:37:144][INFO ][o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener] Restarting due to 1 class path change (0 additions, 1 deletion, 0 modifications)
+[20251015 21:01:37:146][INFO ][o.apache.coyote.http11.Http11NioProtocol] Stopping ProtocolHandler ["http-nio-4000"]
+[20251015 21:01:37:174][INFO ][com.example.demo.DemoApplication] Starting DemoApplication using Java 17.0.9 with PID 29096 (/Users/jangka512/IdeaProjects/tosspayments-sample/spring-javascript/target/classes started by jangka512 in /Users/jangka512/IdeaProjects/tosspayments-sample/spring-javascript)
+[20251015 21:01:37:174][INFO ][com.example.demo.DemoApplication] No active profile set, falling back to 1 default profile: "default"
+[20251015 21:01:37:216][INFO ][o.s.b.w.embedded.tomcat.TomcatWebServer] Tomcat initialized with port 4000 (http)
+[20251015 21:01:37:216][INFO ][o.apache.coyote.http11.Http11NioProtocol] Initializing ProtocolHandler ["http-nio-4000"]
+[20251015 21:01:37:217][INFO ][o.apache.catalina.core.StandardService] Starting service [Tomcat]
+[20251015 21:01:37:217][INFO ][org.apache.catalina.core.StandardEngine] Starting Servlet engine: [Apache Tomcat/10.1.16]
+[20251015 21:01:37:219][INFO ][o.a.c.c.C.[Tomcat].[localhost].[/]] Initializing Spring embedded WebApplicationContext
+[20251015 21:01:37:219][INFO ][o.s.b.w.s.c.ServletWebServerApplicationContext] Root WebApplicationContext: initialization completed in 44 ms
+[20251015 21:01:37:239][INFO ][o.s.b.d.a.OptionalLiveReloadServer] LiveReload server is running on port 35729
+[20251015 21:01:37:241][INFO ][o.apache.coyote.http11.Http11NioProtocol] Starting ProtocolHandler ["http-nio-4000"]
+[20251015 21:01:37:242][INFO ][o.s.b.w.embedded.tomcat.TomcatWebServer] Tomcat started on port 4000 (http) with context path ''
+[20251015 21:01:37:243][INFO ][com.example.demo.DemoApplication] Started DemoApplication in 0.077 seconds (process running for 484.042)
+[20251015 21:01:37:244][INFO ][o.s.b.d.a.ConditionEvaluationDeltaLoggingListener] Condition evaluation unchanged
+[20251015 21:03:34:012][INFO ][o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener] Restarting due to 1 class path change (1 addition, 0 deletions, 0 modifications)
+[20251015 21:03:34:013][INFO ][o.apache.coyote.http11.Http11NioProtocol] Stopping ProtocolHandler ["http-nio-4000"]
+[20251015 21:03:34:044][INFO ][com.example.demo.DemoApplication] Starting DemoApplication using Java 17.0.9 with PID 29096 (/Users/jangka512/IdeaProjects/tosspayments-sample/spring-javascript/target/classes started by jangka512 in /Users/jangka512/IdeaProjects/tosspayments-sample/spring-javascript)
+[20251015 21:03:34:044][INFO ][com.example.demo.DemoApplication] No active profile set, falling back to 1 default profile: "default"
+[20251015 21:03:34:086][INFO ][o.s.b.w.embedded.tomcat.TomcatWebServer] Tomcat initialized with port 4000 (http)
+[20251015 21:03:34:086][INFO ][o.apache.coyote.http11.Http11NioProtocol] Initializing ProtocolHandler ["http-nio-4000"]
+[20251015 21:03:34:086][INFO ][o.apache.catalina.core.StandardService] Starting service [Tomcat]
+[20251015 21:03:34:086][INFO ][org.apache.catalina.core.StandardEngine] Starting Servlet engine: [Apache Tomcat/10.1.16]
+[20251015 21:03:34:089][INFO ][o.a.c.c.C.[Tomcat].[localhost].[/]] Initializing Spring embedded WebApplicationContext
+[20251015 21:03:34:089][INFO ][o.s.b.w.s.c.ServletWebServerApplicationContext] Root WebApplicationContext: initialization completed in 44 ms
+[20251015 21:03:34:107][INFO ][o.s.b.d.a.OptionalLiveReloadServer] LiveReload server is running on port 35729
+[20251015 21:03:34:109][INFO ][o.apache.coyote.http11.Http11NioProtocol] Starting ProtocolHandler ["http-nio-4000"]
+[20251015 21:03:34:110][INFO ][o.s.b.w.embedded.tomcat.TomcatWebServer] Tomcat started on port 4000 (http) with context path ''
+[20251015 21:03:34:111][INFO ][com.example.demo.DemoApplication] Started DemoApplication in 0.075 seconds (process running for 600.911)
+[20251015 21:03:34:112][INFO ][o.s.b.d.a.ConditionEvaluationDeltaLoggingListener] Condition evaluation unchanged
+[20251015 21:03:55:137][INFO ][o.a.c.c.C.[Tomcat].[localhost].[/]] Initializing Spring DispatcherServlet 'dispatcherServlet'
+[20251015 21:03:55:138][INFO ][o.s.web.servlet.DispatcherServlet] Initializing Servlet 'dispatcherServlet'
+[20251015 21:03:55:139][INFO ][o.s.web.servlet.DispatcherServlet] Completed initialization in 1 ms
+[20251015 21:05:04:230][INFO ][o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener] Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+[20251015 21:05:04:233][INFO ][o.apache.coyote.http11.Http11NioProtocol] Stopping ProtocolHandler ["http-nio-4000"]
+[20251015 21:05:04:287][INFO ][com.example.demo.DemoApplication] Starting DemoApplication using Java 17.0.9 with PID 29096 (/Users/jangka512/IdeaProjects/tosspayments-sample/spring-javascript/target/classes started by jangka512 in /Users/jangka512/IdeaProjects/tosspayments-sample/spring-javascript)
+[20251015 21:05:04:288][INFO ][com.example.demo.DemoApplication] No active profile set, falling back to 1 default profile: "default"
+[20251015 21:05:04:330][INFO ][o.s.b.w.embedded.tomcat.TomcatWebServer] Tomcat initialized with port 4000 (http)
+[20251015 21:05:04:330][INFO ][o.apache.coyote.http11.Http11NioProtocol] Initializing ProtocolHandler ["http-nio-4000"]
+[20251015 21:05:04:330][INFO ][o.apache.catalina.core.StandardService] Starting service [Tomcat]
+[20251015 21:05:04:330][INFO ][org.apache.catalina.core.StandardEngine] Starting Servlet engine: [Apache Tomcat/10.1.16]
+[20251015 21:05:04:332][INFO ][o.a.c.c.C.[Tomcat].[localhost].[/]] Initializing Spring embedded WebApplicationContext
+[20251015 21:05:04:332][INFO ][o.s.b.w.s.c.ServletWebServerApplicationContext] Root WebApplicationContext: initialization completed in 44 ms
+[20251015 21:05:04:347][INFO ][o.s.b.d.a.OptionalLiveReloadServer] LiveReload server is running on port 35729
+[20251015 21:05:04:350][INFO ][o.apache.coyote.http11.Http11NioProtocol] Starting ProtocolHandler ["http-nio-4000"]
+[20251015 21:05:04:350][INFO ][o.s.b.w.embedded.tomcat.TomcatWebServer] Tomcat started on port 4000 (http) with context path ''
+[20251015 21:05:04:352][INFO ][com.example.demo.DemoApplication] Started DemoApplication in 0.075 seconds (process running for 691.152)
+[20251015 21:05:04:352][INFO ][o.s.b.d.a.ConditionEvaluationDeltaLoggingListener] Condition evaluation unchanged

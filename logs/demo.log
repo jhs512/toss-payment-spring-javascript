@@ -1,0 +1,69 @@
+[20251016 09:08:13:091][INFO ][o.a.c.c.C.[Tomcat].[localhost].[/]] Initializing Spring DispatcherServlet 'dispatcherServlet'
+[20251016 09:08:13:094][INFO ][o.s.web.servlet.DispatcherServlet] Initializing Servlet 'dispatcherServlet'
+[20251016 09:08:13:095][INFO ][o.s.web.servlet.DispatcherServlet] Completed initialization in 0 ms
+[20251016 09:09:59:088][INFO ][o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener] Restarting due to 11 class path changes (0 additions, 10 deletions, 1 modification)
+[20251016 09:09:59:090][INFO ][o.apache.coyote.http11.Http11NioProtocol] Stopping ProtocolHandler ["http-nio-4000"]
+[20251016 09:09:59:136][INFO ][com.example.demo.DemoApplication] Starting DemoApplication using Java 17.0.9 with PID 29096 (/Users/jangka512/IdeaProjects/tosspayments-sample/spring-javascript/target/classes started by jangka512 in /Users/jangka512/IdeaProjects/tosspayments-sample/spring-javascript)
+[20251016 09:09:59:136][INFO ][com.example.demo.DemoApplication] No active profile set, falling back to 1 default profile: "default"
+[20251016 09:09:59:182][INFO ][o.s.b.w.embedded.tomcat.TomcatWebServer] Tomcat initialized with port 4000 (http)
+[20251016 09:09:59:182][INFO ][o.apache.coyote.http11.Http11NioProtocol] Initializing ProtocolHandler ["http-nio-4000"]
+[20251016 09:09:59:182][INFO ][o.apache.catalina.core.StandardService] Starting service [Tomcat]
+[20251016 09:09:59:182][INFO ][org.apache.catalina.core.StandardEngine] Starting Servlet engine: [Apache Tomcat/10.1.16]
+[20251016 09:09:59:184][INFO ][o.a.c.c.C.[Tomcat].[localhost].[/]] Initializing Spring embedded WebApplicationContext
+[20251016 09:09:59:184][INFO ][o.s.b.w.s.c.ServletWebServerApplicationContext] Root WebApplicationContext: initialization completed in 47 ms
+[20251016 09:09:59:202][WARN ][o.s.b.a.t.ThymeleafAutoConfiguration$DefaultTemplateResolverConfiguration] Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+[20251016 09:09:59:207][INFO ][o.s.b.d.a.OptionalLiveReloadServer] LiveReload server is running on port 35729
+[20251016 09:09:59:209][INFO ][o.apache.coyote.http11.Http11NioProtocol] Starting ProtocolHandler ["http-nio-4000"]
+[20251016 09:09:59:210][INFO ][o.s.b.w.embedded.tomcat.TomcatWebServer] Tomcat started on port 4000 (http) with context path ''
+[20251016 09:09:59:212][INFO ][com.example.demo.DemoApplication] Started DemoApplication in 0.085 seconds (process running for 3417.733)
+[20251016 09:09:59:212][INFO ][o.s.b.d.a.ConditionEvaluationDeltaLoggingListener] Condition evaluation unchanged
+[20251016 09:11:36:861][INFO ][o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener] Restarting due to 1 class path change (0 additions, 1 deletion, 0 modifications)
+[20251016 09:11:36:862][INFO ][o.apache.coyote.http11.Http11NioProtocol] Stopping ProtocolHandler ["http-nio-4000"]
+[20251016 09:11:36:899][INFO ][com.example.demo.DemoApplication] Starting DemoApplication using Java 17.0.9 with PID 29096 (/Users/jangka512/IdeaProjects/tosspayments-sample/spring-javascript/target/classes started by jangka512 in /Users/jangka512/IdeaProjects/tosspayments-sample/spring-javascript)
+[20251016 09:11:36:900][INFO ][com.example.demo.DemoApplication] No active profile set, falling back to 1 default profile: "default"
+[20251016 09:11:36:937][INFO ][o.s.b.w.embedded.tomcat.TomcatWebServer] Tomcat initialized with port 4000 (http)
+[20251016 09:11:36:937][INFO ][o.apache.coyote.http11.Http11NioProtocol] Initializing ProtocolHandler ["http-nio-4000"]
+[20251016 09:11:36:937][INFO ][o.apache.catalina.core.StandardService] Starting service [Tomcat]
+[20251016 09:11:36:937][INFO ][org.apache.catalina.core.StandardEngine] Starting Servlet engine: [Apache Tomcat/10.1.16]
+[20251016 09:11:36:939][INFO ][o.a.c.c.C.[Tomcat].[localhost].[/]] Initializing Spring embedded WebApplicationContext
+[20251016 09:11:36:939][INFO ][o.s.b.w.s.c.ServletWebServerApplicationContext] Root WebApplicationContext: initialization completed in 39 ms
+[20251016 09:11:36:954][WARN ][o.s.b.a.t.ThymeleafAutoConfiguration$DefaultTemplateResolverConfiguration] Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+[20251016 09:11:36:958][INFO ][o.s.b.d.a.OptionalLiveReloadServer] LiveReload server is running on port 35729
+[20251016 09:11:36:960][INFO ][o.apache.coyote.http11.Http11NioProtocol] Starting ProtocolHandler ["http-nio-4000"]
+[20251016 09:11:36:961][INFO ][o.s.b.w.embedded.tomcat.TomcatWebServer] Tomcat started on port 4000 (http) with context path ''
+[20251016 09:11:36:962][INFO ][com.example.demo.DemoApplication] Started DemoApplication in 0.072 seconds (process running for 3515.485)
+[20251016 09:11:36:962][INFO ][o.s.b.d.a.ConditionEvaluationDeltaLoggingListener] Condition evaluation unchanged
+[20251016 09:12:12:965][INFO ][com.example.demo.DemoApplication] Starting DemoApplication using Java 17.0.9 with PID 30677 (/Users/jangka512/IdeaProjects/tosspayments-sample/spring-javascript/target/classes started by jangka512 in /Users/jangka512/IdeaProjects/tosspayments-sample/spring-javascript)
+[20251016 09:12:12:966][INFO ][com.example.demo.DemoApplication] No active profile set, falling back to 1 default profile: "default"
+[20251016 09:12:12:981][INFO ][o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor] Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+[20251016 09:12:12:981][INFO ][o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor] For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+[20251016 09:12:13:283][INFO ][o.s.b.w.embedded.tomcat.TomcatWebServer] Tomcat initialized with port 8080 (http)
+[20251016 09:12:13:286][INFO ][o.apache.coyote.http11.Http11NioProtocol] Initializing ProtocolHandler ["http-nio-8080"]
+[20251016 09:12:13:286][INFO ][o.apache.catalina.core.StandardService] Starting service [Tomcat]
+[20251016 09:12:13:286][INFO ][org.apache.catalina.core.StandardEngine] Starting Servlet engine: [Apache Tomcat/10.1.16]
+[20251016 09:12:13:300][INFO ][o.a.c.c.C.[Tomcat].[localhost].[/]] Initializing Spring embedded WebApplicationContext
+[20251016 09:12:13:300][INFO ][o.s.b.w.s.c.ServletWebServerApplicationContext] Root WebApplicationContext: initialization completed in 319 ms
+[20251016 09:12:13:395][WARN ][o.s.b.a.t.ThymeleafAutoConfiguration$DefaultTemplateResolverConfiguration] Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+[20251016 09:12:13:408][INFO ][o.s.b.d.a.OptionalLiveReloadServer] LiveReload server is running on port 35729
+[20251016 09:12:13:417][INFO ][o.apache.coyote.http11.Http11NioProtocol] Starting ProtocolHandler ["http-nio-8080"]
+[20251016 09:12:13:425][INFO ][o.s.b.w.embedded.tomcat.TomcatWebServer] Tomcat started on port 8080 (http) with context path ''
+[20251016 09:12:13:429][INFO ][com.example.demo.DemoApplication] Started DemoApplication in 0.631 seconds (process running for 0.879)
+[20251016 09:13:20:262][INFO ][o.a.c.c.C.[Tomcat].[localhost].[/]] Initializing Spring DispatcherServlet 'dispatcherServlet'
+[20251016 09:13:20:262][INFO ][o.s.web.servlet.DispatcherServlet] Initializing Servlet 'dispatcherServlet'
+[20251016 09:13:20:263][INFO ][o.s.web.servlet.DispatcherServlet] Completed initialization in 1 ms
+[20251016 09:13:37:434][INFO ][o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener] Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+[20251016 09:13:37:441][INFO ][o.apache.coyote.http11.Http11NioProtocol] Stopping ProtocolHandler ["http-nio-8080"]
+[20251016 09:13:37:497][INFO ][com.example.demo.DemoApplication] Starting DemoApplication using Java 17.0.9 with PID 30677 (/Users/jangka512/IdeaProjects/tosspayments-sample/spring-javascript/target/classes started by jangka512 in /Users/jangka512/IdeaProjects/tosspayments-sample/spring-javascript)
+[20251016 09:13:37:497][INFO ][com.example.demo.DemoApplication] No active profile set, falling back to 1 default profile: "default"
+[20251016 09:13:37:550][INFO ][o.s.b.w.embedded.tomcat.TomcatWebServer] Tomcat initialized with port 8080 (http)
+[20251016 09:13:37:551][INFO ][o.apache.coyote.http11.Http11NioProtocol] Initializing ProtocolHandler ["http-nio-8080"]
+[20251016 09:13:37:551][INFO ][o.apache.catalina.core.StandardService] Starting service [Tomcat]
+[20251016 09:13:37:551][INFO ][org.apache.catalina.core.StandardEngine] Starting Servlet engine: [Apache Tomcat/10.1.16]
+[20251016 09:13:37:553][INFO ][o.a.c.c.C.[Tomcat].[localhost].[/]] Initializing Spring embedded WebApplicationContext
+[20251016 09:13:37:553][INFO ][o.s.b.w.s.c.ServletWebServerApplicationContext] Root WebApplicationContext: initialization completed in 55 ms
+[20251016 09:13:37:576][WARN ][o.s.b.a.t.ThymeleafAutoConfiguration$DefaultTemplateResolverConfiguration] Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+[20251016 09:13:37:580][INFO ][o.s.b.d.a.OptionalLiveReloadServer] LiveReload server is running on port 35729
+[20251016 09:13:37:582][INFO ][o.apache.coyote.http11.Http11NioProtocol] Starting ProtocolHandler ["http-nio-8080"]
+[20251016 09:13:37:583][INFO ][o.s.b.w.embedded.tomcat.TomcatWebServer] Tomcat started on port 8080 (http) with context path ''
+[20251016 09:13:37:585][INFO ][com.example.demo.DemoApplication] Started DemoApplication in 0.1 seconds (process running for 85.036)
+[20251016 09:13:37:586][INFO ][o.s.b.d.a.ConditionEvaluationDeltaLoggingListener] Condition evaluation unchanged
